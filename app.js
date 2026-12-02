@@ -6,12 +6,20 @@
   var h1 = document.querySelector('.split');
   if (h1) {
     var txt = h1.getAttribute('data-text') || h1.textContent;
+    var parts = txt.split(' ');
     h1.textContent = '';
-    txt.split('').forEach(function(ch){
-      if (ch === ' ') { var s = document.createElement('span'); s.className = 'sp'; h1.appendChild(s); return; }
-      var w = document.createElement('span'); w.className = 'l';
-      var i = document.createElement('i'); i.textContent = ch;
-      w.appendChild(i); h1.appendChild(w);
+    var k = 0;
+    parts.forEach(function(word, wi){
+      var wd = document.createElement('span'); wd.className = 'word';
+      word.split('').forEach(function(ch){
+        var w = document.createElement('span'); w.className = 'l';
+        var i = document.createElement('i'); i.textContent = ch;
+        i.style.transitionDelay = (k * 0.035).toFixed(3) + 's';
+        k++;
+        w.appendChild(i); wd.appendChild(w);
+      });
+      h1.appendChild(wd);
+      if (wi < parts.length - 1) { var s = document.createElement('span'); s.className = 'sp'; h1.appendChild(s); }
     });
     setTimeout(function(){ h1.classList.add('in'); }, 120);
   }
