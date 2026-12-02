@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PARKOUR — L'art du déplacement</title>
+<meta name="description" content="Un site-manifeste consacré au parkour : les mouvements, l'histoire, la ville comme terrain de jeu.">
+<meta property="og:title" content="PARKOUR — L'art du déplacement">
+<meta property="og:description" content="Tout est un obstacle. La ville aussi.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230A0A0A'/><path d='M20 70 L45 25 L58 45 L80 30' stroke='%23C8FF2E' stroke-width='9' fill='none'/></svg>">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="#top">PARK<span>OUR</span></a>
+  <nav>
+    <a href="#manifeste">Manifeste</a>
+    <a href="#galerie">Galerie</a>
+    <a href="#mouvements">Mouvements</a>
+    <a href="#histoire">Histoire</a>
+  </nav>
+  <p class="nav-issue">Saison 01 — 2026</p>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-media" data-speed="-0.18"><img src="images/hero.jpg" alt="Traceur en plein saut entre deux toits de béton"></div>
+    <div class="hero-veil"></div>
+    <div class="hero-inner">
+      <p class="eyebrow reveal">Parkour · art du déplacement · depuis 1988</p>
+      <h1 class="split" data-text="TOUT EST UN OBSTACLE">TOUT EST UN OBSTACLE</h1>
+      <p class="lede reveal">Le parkour ne se pratique pas dans un gymnase. Il se lit dans une rampe, une main courante, un mur de béton. Ici, on raconte ce sport qui fait de la ville un terrain de jeu.</p>
+      <div class="hero-foot reveal">
+        <span class="dot"></span><span>Faites défiler — tout bouge</span>
+      </div>
+    </div>
+    <div class="hero-tag" aria-hidden="true">01</div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="marquee">
+      <span>COURIR</span><i>◆</i><span>SAUTER</span><i>◆</i><span>GRIMPER</span><i>◆</i><span>ATTERRIR</span><i>◆</i><span>RECOMMENCER</span><i>◆</i>
+      <span>COURIR</span><i>◆</i><span>SAUTER</span><i>◆</i><span>GRIMPER</span><i>◆</i><span>ATTERRIR</span><i>◆</i><span>RECOMMENCER</span><i>◆</i>
+    </div>
+  </div>
+
+  <section class="manifeste" id="manifeste">
+    <div class="wrap">
+      <p class="eyebrow reveal">01 — Manifeste</p>
+      <p class="big-text" id="bigtext">On ne saute pas pour sauter. On saute pour aller d'un point A à un point B, le plus vite, le plus proprement possible. Le reste — les figures, les vidéos, les applaudissements — n'est que la conséquence. Le parkour est une discipline de déplacement, pas une collection de cascades.</p>
+      <div class="manifeste-grid">
+        <div class="m-item reveal"><h3>Utilité</h3><p>Chaque geste répond à un besoin réel : franchir, monter, descendre, atteindre. Rien n'est décoratif.</p></div>
+        <div class="m-item reveal"><h3>Répétition</h3><p>Un saut se travaille mille fois, à vide, sur un muret bas, avant d'être tenté une seule fois à dix mètres du sol.</p></div>
+        <div class="m-item reveal"><h3>Humilité</h3><p>Le sol ne négocie pas. Il rappelle, chaque fois, que la technique passe avant l'audace.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="rail" id="galerie">
+    <div class="rail-sticky">
+      <div class="rail-head">
+        <p class="eyebrow">02 — Galerie</p>
+        <h2>LE CORPS<br>DANS LA VILLE</h2>
+      </div>
+      <div class="rail-track" id="track">
+        <article class="card">
+          <div class="card-img"><img src="images/wall.jpg" alt="Course sur un mur de béton"></div>
+          <div class="card-txt"><span>01 / L'obstacle</span><h3>Le saut de bras</h3><p>Deux appuis, les mains qui poussent, le corps qui passe. L'obstacle est avalé, pas contourné.</p></div>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="images/jump.jpg" alt="Saut de précision sur une rambarde"></div>
+          <div class="card-txt"><span>02 / Le vide</span><h3>Saut de précision</h3><p>Une rambarde de dix centimètres, un écart de deux mètres, zéro droit à l'erreur.</p></div>
+        </article>
+        <article class="card card-type">
+          <div class="card-txt"><span>03 / Le sol</span><h3>Atterrir,<br>pas tomber.</h3><p>La réception est le geste le plus travaillé et le moins filmé. Genoux fléchis, poids réparti, silence.</p></div>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="images/land.jpg" alt="Réception en position accroupie sur du béton"></div>
+          <div class="card-txt"><span>04 / L'impact</span><h3>La réception</h3><p>Ce qui distingue un traceur d'un cascadeur : la capacité à repartir aussitôt.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="chiffres">
+    <div class="wrap chiffres-grid">
+      <div class="chiffre reveal"><strong data-count="1988">0</strong><span>Premières traces filmées, à Lisses</span></div>
+      <div class="chiffre reveal"><strong data-count="6">0</strong><span>Mouvements fondamentaux</span></div>
+      <div class="chiffre reveal"><strong data-count="20">0</strong><span>Ans pour passer de la rue au cinéma</span></div>
+      <div class="chiffre reveal"><strong data-count="0">0</strong><span>Compétition officielle à ce jour</span></div>
+    </div>
+  </section>
+
+  <section class="mouvements" id="mouvements">
+    <div class="wrap">
+      <p class="eyebrow reveal">03 — Répertoire</p>
+      <h2 class="h2 reveal">SIX GESTES,<br>UNE SEULE LOGIQUE.</h2>
+      <ul class="moves">
+        <li class="move reveal"><span class="num">01</span><div><h3>Course d'élan</h3><p>Tout part de là. Sans vitesse maîtrisée, aucun saut n'existe.</p></div><span class="tag">Base</span></li>
+        <li class="move reveal"><span class="num">02</span><div><h3>Saut de bras</h3><p>Franchir un obstacle en posant les mains, jambes passant sur le côté.</p></div><span class="tag">Franchissement</span></li>
+        <li class="move reveal"><span class="num">03</span><div><h3>Saut de fond</h3><p>Saut en contrebas, réception absorbée, regard déjà tourné vers la suite.</p></div><span class="tag">Descente</span></li>
+        <li class="move reveal"><span class="num">04</span><div><h3>Passe muraille</h3><p>Un appui sur le mur, le corps qui monte, la main qui accroche le rebord.</p></div><span class="tag">Ascension</span></li>
+        <li class="move reveal"><span class="num">05</span><div><h3>Dash</h3><p>Le saut de détente, tendu, qui transforme une chute en trajectoire.</p></div><span class="tag">Amplitude</span></li>
+        <li class="move reveal"><span class="num">06</span><div><h3>Réception</h3><p>Le geste qui rend tout le reste possible : encaisser sans se blesser.</p></div><span class="tag">Contrôle</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="hist" id="histoire">
+    <div class="wrap">
+      <p class="eyebrow reveal">04 — Origines</p>
+      <h2 class="h2 reveal">UNE LIGNE<br>DE FUITE.</h2>
+      <div class="timeline">
+        <div class="tl-line" aria-hidden="true"><span id="tlfill"></span></div>
+        <article class="tl reveal"><span class="tl-year">1900</span><h3>La méthode naturelle</h3><p>Georges Hébert formalise un entraînement fondé sur le déplacement, la course et le franchissement. Le corps devient un outil, pas une vitrine.</p></article>
+        <article class="tl reveal"><span class="tl-year">1988</span><h3>Lisses et Évry</h3><p>Une bande de jeunes de l'Essonne commence à filmer ses parcours entre les barres et les dalles des cités. Le mot n'existe pas encore.</p></article>
+        <article class="tl reveal"><span class="tl-year">1997</span><h3>Les Yamakasi</h3><p>Le groupe se nomme, se filme, se montre. « L'art du déplacement » devient un nom propre et une promesse.</p></article>
+        <article class="tl reveal"><span class="tl-year">2001</span><h3>Le split</h3><p>David Belle et Sébastien Foucan séparent leurs pratiques. Le parkour se distingue du freerunning, plus acrobatique et plus spectaculaire.</p></article>
+        <article class="tl reveal"><span class="tl-year">2004</span><h3>Le cinéma</h3><p>Banlieue 13 exporte la discipline. Les toits de Paris deviennent un décor, et le parkour une image mondiale.</p></article>
+        <article class="tl reveal"><span class="tl-year">Aujourd'hui</span><h3>Un sport, enfin</h3><p>Fédérations, salles, compétitions naissantes : la discipline se structure sans renier la rue, qui reste son seul vrai terrain.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote">
+    <div class="quote-media" data-speed="-0.12"><img src="images/hero.jpg" alt=""></div>
+    <div class="quote-veil"></div>
+    <blockquote class="reveal">« Le sol est le seul juge. »</blockquote>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-big">PARK<span>OUR</span></p>
+    <div class="foot-grid">
+      <p>Un site-manifeste consacré au parkour : les gestes, les lieux, ceux qui les pratiquent. Aucune affiliation fédérale, aucune boutique.</p>
+      <p>Conçu pour être parcouru au défilement. Chaque section bouge, se décale, se révèle. Sur téléphone, les mêmes effets, en plus court.</p>
+    </div>
+    <p class="foot-legal">© 2026 — Visuels générés, non documentaires. Pratique encadrée, progressive, jamais seul.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
